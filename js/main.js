@@ -3,8 +3,8 @@
    contact + tag website-lead-owl + source "site" + note with every answer. No token ever in the browser. */
 window.OWL_CONFIG = window.OWL_CONFIG || {
   crmWebhook: 'https://mediagrowth.com.br/owl-lead-api/api.php',
-  phoneDisplay: '(978) 239-2635',
-  phoneTel: '+19782392635'
+  phoneDisplay: '(978) 982-1623',
+  phoneTel: '+19789821623'
 };
 
 const OWL_TRACK_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid'];
